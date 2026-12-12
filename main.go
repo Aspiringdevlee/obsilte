@@ -12,7 +12,7 @@ import (
 
 var currentVersion = "dev"
 
-const releaseRepo = "obslite"
+const releaseRepo = "https://github.com/Aspiringdevlee/obsilte"
 
 //go:embed all:frontend
 var assets embed.FS
