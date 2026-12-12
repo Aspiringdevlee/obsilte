@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>OBS Lite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="update" class="banner hidden">
+    <span id="update-text"></span>
+    <button id="update-btn">View update</button>
+    <button id="update-dismiss" class="ghost">Later</button>
+  </div>
+
+  <main>
+    <section class="stage">
+      <div class="preview">
+        <img id="preview" alt="" />
+        <div id="rec-badge" class="hidden"><span class="dot"></span><span id="rec-time">00:00:00</span></div>
+        <div id="placeholder">Starting capture…</div>
+      </div>
+      <div class="controls">
+        <button id="rec-btn" class="rec">● Start Recording</button>
+        <span id="status"></span>
+      </div>
+    </section>
+
+    <aside>
+      <h3>Source</h3>
+      <label>Display <select id="display"></select></label>
+      <label>Frame rate
+        <select id="fps">
+          <option>15</option><option selected>30</option><option>60</option>
+        </select>
+      </label>
+
+      <h3>Camera</h3>
+      <label>Webcam <select id="cam"><option value="">None</option></select></label>
+      <label>Position
+        <select id="cam-corner">
+          <option value="br" selected>Bottom right</option><option value="bl">Bottom left</option>
+          <option value="tr">Top right</option><option value="tl">Top left</option>
+        </select>
+      </label>
+      <label>Size
+        <select id="cam-size">
+          <option value="15">Small</option><option value="25" selected>Medium</option><option value="40">Large</option>
+        </select>
+      </label>
+
+      <h3>Audio</h3>
+      <label>Microphone / desktop audio <select id="mic"><option value="">None</option></select></label>
+      <button id="dev-refresh" class="ghost">Refresh devices</button>
+
+      <h3>Output</h3>
+      <p class="muted">MP4 (H.264) saved to<br><code>~/Videos/OBSLite</code></p>
+
+      <h3>App</h3>
+      <p class="muted">Version <code id="version">…</code></p>
+      <button id="check-btn" class="ghost">Check for updates</button>
+    </aside>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
